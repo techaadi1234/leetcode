@@ -161,6 +161,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/techaadi1234/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/techaadi1234/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/techaadi1234/leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1844-replace-all-digits-with-characters](https://github.com/techaadi1234/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/techaadi1234/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
 |  |
