@@ -27,6 +27,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/techaadi1234/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/techaadi1234/leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1248-count-number-of-nice-subarrays](https://github.com/techaadi1234/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/techaadi1234/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/techaadi1234/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/techaadi1234/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
@@ -128,6 +129,7 @@
 | [0435-non-overlapping-intervals](https://github.com/techaadi1234/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/techaadi1234/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/techaadi1234/leetcode/tree/master/0907-sum-of-subarray-minimums) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/techaadi1234/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Simulation
 |  |
 | ------- |
@@ -278,6 +280,7 @@
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/techaadi1234/leetcode/tree/master/0085-maximal-rectangle) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/techaadi1234/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Depth-First Search
 |  |
 | ------- |
