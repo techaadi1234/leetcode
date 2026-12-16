@@ -14,6 +14,7 @@
 | [0085-maximal-rectangle](https://github.com/techaadi1234/leetcode/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/techaadi1234/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/techaadi1234/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0128-longest-consecutive-sequence](https://github.com/techaadi1234/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/techaadi1234/leetcode/tree/master/0135-candy) |
 | [0204-count-primes](https://github.com/techaadi1234/leetcode/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/techaadi1234/leetcode/tree/master/0238-product-of-array-except-self) |
@@ -96,6 +97,7 @@
 | [0076-minimum-window-substring](https://github.com/techaadi1234/leetcode/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/techaadi1234/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/techaadi1234/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0128-longest-consecutive-sequence](https://github.com/techaadi1234/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0355-design-twitter](https://github.com/techaadi1234/leetcode/tree/master/0355-design-twitter) |
 | [0424-longest-repeating-character-replacement](https://github.com/techaadi1234/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/techaadi1234/leetcode/tree/master/0496-next-greater-element-i) |
@@ -330,4 +332,8 @@
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/techaadi1234/leetcode/tree/master/0173-binary-search-tree-iterator) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/techaadi1234/leetcode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
