@@ -27,6 +27,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/techaadi1234/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/techaadi1234/leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1248-count-number-of-nice-subarrays](https://github.com/techaadi1234/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
+| [1992-find-all-groups-of-farmland](https://github.com/techaadi1234/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/techaadi1234/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/techaadi1234/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/techaadi1234/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -280,6 +281,7 @@
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/techaadi1234/leetcode/tree/master/0085-maximal-rectangle) |
+| [1992-find-all-groups-of-farmland](https://github.com/techaadi1234/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/techaadi1234/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Depth-First Search
 |  |
@@ -293,6 +295,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/techaadi1234/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/techaadi1234/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/techaadi1234/leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/techaadi1234/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -302,6 +305,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/techaadi1234/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/techaadi1234/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/techaadi1234/leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/techaadi1234/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## DP on Trees
 |  |
 | ------- |
